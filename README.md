@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hey folks, I'm Israel939
 
-<!--
-**Israel939/Israel939** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Just building things. Build engineer.
 
-Here are some ideas to get you started:
+> Hi all — Computer engineering student • Rust & Linux • speaks Dutch • skiing 🧪 🔧
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎯 Interested in side projects and databases
+- 🌱 Learning Polish and Indonesian
+- 🔨 Building a Rust rewrite of something
+- 🧪 Exploring side projects
+- side projects
+- databases
+- OCaml, TypeScript, React & Node.js, Rust & Linux, Julia, Haskell, Rust, R
+
+---
+
+_Simplicity is prerequisite for reliability. — Edsger W. Dijkstra_
